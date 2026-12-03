@@ -56,3 +56,14 @@ Hauptbahnhof Berlin 3D**#Übung **
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout.jpg?raw=true)
+
+
+**#Übung**
+
+
+Drogenkonsum Hauptstädte Europa**#Übung **
+
+
+
+
+![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/worldhappinessindex2D.jpg?raw=true)

@@ -1,12 +1,11 @@
 **#Übung 1**
 **##Beispiel**
 
-Digitales Höhenmodell des Nevado de [**#Übung 1**
-**##Beispiel**
-
+Digitales Höhenmodell des Nevado de Toluca
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout.png?raw=true)
 
+Für dieses Höhenmodell wurde ein DEM als Ausgangsdaten heruntergeladen. Das DEM wurde dann in einem ArcGISpro Projekt geöffnet. Der erste Schritt zum finalen Ergebnis war ein reguläres Hillshade aus dem DEM zu erzeugen. Das DEM wird dann über das Hillshade gelegt und dann mit ausgewählten Farben eingefärbt. Daraufhin wird das Layout erstellt und angepasst sodass die Karte gut sichtbar ist.
 
 **Übung** **Geländedarstellung**
 

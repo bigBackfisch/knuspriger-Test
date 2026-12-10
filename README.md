@@ -76,3 +76,14 @@ Drogenkonsum Hauptstädte Europa**#Übung **
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout1.jpg?raw=true)
+
+
+**#Übung**
+
+
+3D Darstellung von Durschnittsalter und Mieten pro Quadratmeter mithilfe eines Gitternetzes**#Übung **
+
+
+
+
+![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/deutschland3Dmieten_alter.png?raw=true)

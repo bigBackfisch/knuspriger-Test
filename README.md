@@ -70,16 +70,16 @@ Bei dieser Karte wurde eine Reliefkarte von Japan erstellt mithilfe eines weltwe
 
 Für diese Übung wurde eine dreidimensionale Darstellung des Bereichs um den Berliner Hauptbahnhof erstellt. Dabei werden die Gebäude mit Höhenangaben in eine Szene geladen und in einen 3D Layer umgewandelt. Durch unterschiedliche Farbgebungen werden einzelne Gebäudegruppen voneinander abgegrenzt. Die Darstellung ermöglicht es, Gebäudehöhen, Baukörper und räumliche Beziehungen zwischen den Objekten besser zu erfassen als in einer klassischen zweidimensionalen Karte.
 
-**#Übung**
+**#Übung 7**
 
 
-Drogenkonsum Hauptstädte Europa**#Übung **
-
+**##Drogenkonsum Hauptstädte Europa **
 
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/worldhappinessindex2D.jpg?raw=true)
 
+In dieser Übung wird der Drogenkonsum in europäischen Hauptstädten thematisch kartographisch dargestellt. Die einzelnen Standorte werden durch Kreisdiagramme präsentiert. Verschiedene Farben kennzeichnen dabei unterschiedliche Substanzen wie Methamphetamin, Cannabis, MDMA, Ketamin, Amphetamin und Kokain. Durch die Verwendung mehrerer Symbolfarben können verschiedene Informationen innerhalb einer Karte kombiniert werden.
 
 **#Übung**
 

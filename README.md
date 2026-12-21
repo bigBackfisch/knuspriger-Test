@@ -79,13 +79,12 @@ Für diese Übung wurde eine dreidimensionale Darstellung des Bereichs um den Be
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/worldhappinessindex2D.jpg?raw=true)
 
+In dieser Übung wird der Drogenkonsum in europäischen Hauptstädten thematisch kartographisch dargestellt. Die einzelnen Standorte werden durch Kreisdiagramme repräsentiert. Verschiedene Farben kennzeichnen dabei unterschiedliche Substanzen wie Methamphetamin, Cannabis, MDMA, Ketamin, Amphetamin und Kokain. Durch die Verwendung mehrerer Symbolfarben können verschiedene Informationen innerhalb einer Karte kombiniert werden. Die räumliche Verteilung der Symbole ermöglicht einen vergleichenden Überblick über die erfassten Werte der europäischen Hauptstädte.
+
 
 **#Übung 8**
 
-
-Drogenkonsum Hauptstädte Europa**#Übung **
-
-
+**##Drogenkonsum Hauptstädte Europa**
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout1.jpg?raw=true)
@@ -101,3 +100,6 @@ In dieser Übung wird auch der Drogenkonsum in europäischen Hauptstädten thema
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/deutschland3Dmieten_alter.png?raw=true)
+
+
+Bei der 10. Übung handelt es sich um ein Karte die mithilfe von einem Gitternetz in einer 3D Szene die durchschnittliche Kaltmiete in Deutschland anzeigt, zusätzlich wird über die Farbgebung das Durchschnittalter angegeben in Deutschland.

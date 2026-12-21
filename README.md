@@ -102,4 +102,4 @@ In dieser Übung wird auch der Drogenkonsum in europäischen Hauptstädten thema
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/deutschland3Dmieten_alter.png?raw=true)
 
 
-Bei der 10. Übung handelt es sich um ein Karte die mithilfe von einem Gitternetz in einer 3D Szene die durchschnittliche Kaltmiete in Deutschland anzeigt, zusätzlich wird über die Farbgebung das Durchschnittalter angegeben in Deutschland.
+Bei der 10. Übung handelt es sich um zwei Karten, die linke bezieht sich auf die Nettokaltmieten in Deutschland und die rechte auf das Durchschnittalter. Beide Karten werden in einer 3D Szene dargestellt und mithilfe eines Gitternetzes, welches vorher durch eine Joinverbindung vernetzt wurde mit den Daten, werden die Höhen gerastert dargestellt. Zusätzlich wird es auch farblich noch angepasst sodass die Daten nicht nur durch die Höhe sondern auch durch die Gestaltung angezeigt werden.

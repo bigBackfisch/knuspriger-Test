@@ -45,7 +45,6 @@ Bei dieser Karte wurde eine Reliefkarte von Japan erstellt mithilfe eines weltwe
 
 4. Bei dieser Übung wurde die Höhendarstellung etwas missbräuchlich genutzt. Die Ausgangsdaten waren eine Tabelle mit verschiedenen statistischen Daten zu Kinderarmut und ein Layer zu den Bezirken Berlins. Nun wurden die statistischen Daten genutzt als Höhenangabe in einer 3D szene um die Bezirke je nach Kinderarmut unterschiedlich hoch darzustellen. Dazu kam noch eine Farbdarstellung die sich auf andere Daten der Tabelle gestützt hat, somit wurde deutlich wo in Berlin die größte Kinderarmut herrscht.
 
-**#Übung**
 
 
 **#Übung 5**

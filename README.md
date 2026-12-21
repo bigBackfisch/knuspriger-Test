@@ -48,26 +48,28 @@ Bei dieser Karte wurde eine Reliefkarte von Japan erstellt mithilfe eines weltwe
 **#Übung**
 
 
-Relief Brandenburg [**#Übung **
+**#Übung 5**
 
-
+**##Spikedarstellung Kinderarmut**
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Screenshot%202026-11-12%20153803.png?raw=true)
 
+5. Die Ausgangsdaten waren fast die selben wie bei Übung 4, nur das in dem Fall ein spezieller Style hinzugefügt wurde mit vorbereiteten Offset. Durch dieses Style konnten ausgewählte statistische Daten mit Spikehöhen angegeben werden. Also grundsätzlich die selbe Aussage wie in Übung 4 nur in einer anderen Darstellungform.
 
 
+**#Übung 6**
 
-**#Übung**
 
-
-Hauptbahnhof Berlin 3D**#Übung **
+**##Hauptbahnhof Berlin 3D**
 
 
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout.jpg?raw=true)
 
+
+Für diese Übung wurde eine dreidimensionale Darstellung des Bereichs um den Berliner Hauptbahnhof erstellt. Dabei werden die Gebäude mit Höhenangaben in eine Szene geladen und in einen 3D Layer umgewandelt. Durch unterschiedliche Farbgebungen werden einzelne Gebäudegruppen voneinander abgegrenzt. Die Darstellung ermöglicht es, Gebäudehöhen, Baukörper und räumliche Beziehungen zwischen den Objekten besser zu erfassen als in einer klassischen zweidimensionalen Karte.
 
 **#Übung**
 

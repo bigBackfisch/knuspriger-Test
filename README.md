@@ -91,10 +91,10 @@ In dieser Übung wird der Drogenkonsum in europäischen Hauptstädten thematisch
 
 In dieser Übung wird auch der Drogenkonsum in europäischen Hauptstädten thematisch kartographisch dargestellt. Die einzelnen Standorte werden diesmal aber in 3D durch Stapeldiagramme dargestellt, die durch vorbereitete Versatzwerte so dargestellt werden können. Verschiedene Farben kennzeichnen dabei unterschiedliche Substanzen wie Methamphetamin, Cannabis, MDMA, Ketamin, Amphetamin und Kokain.
 
-**#Übung**
+**#Übung 10**
 
 
-3D Darstellung von Durschnittsalter und Mieten pro Quadratmeter mithilfe eines Gitternetzes**#Übung **
+**##3D Darstellung von Durschnittsalter und Mieten pro Quadratmeter mithilfe eines Gitternetzes**
 
 
 

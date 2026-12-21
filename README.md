@@ -29,6 +29,7 @@ Bei dieser Karte wurde eine Reliefkarte von Japan erstellt mithilfe eines weltwe
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Screenshot%202026-11-05%20152124.png?raw=true)
 
+Bei dieser Übung wurde wieder ein Relief erstellt, diesmal von Brandenburg. Mithilfe eines DEM konnte ein Hillshade erstellt werden, da Brandenburg nicht unbedingt bekannt ist für hohes Gebirge, haben wir die Höhendarstellung etwas verstärkt bzw. multipliziert um 
 **#Übung**
 **##Beispiel**
 

@@ -1,16 +1,16 @@
 **#Übung 1**
-**##Beispiel**
+**##Digitales Höhenmodell des Nevado de Toluca**
 
-Digitales Höhenmodell des Nevado de Toluca
+
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout.png?raw=true)
 
 1. Digitales Höhenmodell des Nevado de Toluca
 Für die Darstellung des Vulkans Nevado de Toluca wurde ein digitales Höhenmodell (DEM) als Datengrundlage verwendet. Aus diesem wurde zunächst ein Hillshade berechnet, um die topographischen Strukturen hervorzuheben. Anschließend wurde das Höhenmodell mit einer abgestuften Farbgebung versehen und mit dem Hillshade übereinander gelegt. Durch die Überlagerung beider Ebenen werden sowohl die Höhenunterschiede als auch die Geländeformen deutlich sichtbar. Besonders die Kraterstruktur und die umliegenden Gebirgsausläufer lassen sich dadurch gut erkennen.
 
-**Übung 2** **Geländedarstellung**
+**Übung 2** **Relief Japan**
 
-Relief Japan
+
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/japan.jpg?raw=true)
 
 2. Reliefkarte Japan

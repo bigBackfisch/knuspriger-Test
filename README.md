@@ -5,14 +5,18 @@ Digitales Höhenmodell des Nevado de Toluca
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Layout.png?raw=true)
 
-Für dieses Höhenmodell wurde ein DEM als Ausgangsdaten heruntergeladen. Das DEM wurde dann in einem ArcGISpro Projekt geöffnet. Der erste Schritt zum finalen Ergebnis war ein reguläres Hillshade aus dem DEM zu erzeugen. Das DEM wird dann über das Hillshade gelegt und dann mit ausgewählten Farben eingefärbt. Daraufhin wird das Layout erstellt und angepasst sodass die Karte gut sichtbar ist.
+1. Digitales Höhenmodell des Nevado de Toluca
+Für die Darstellung des Vulkans Nevado de Toluca wurde ein digitales Höhenmodell (DEM) als Datengrundlage verwendet. Aus diesem wurde zunächst ein Hillshade berechnet, um die topographischen Strukturen hervorzuheben. Anschließend wurde das Höhenmodell mit einer abgestuften Farbgebung versehen und mit dem Hillshade übereinander gelegt. Durch die Überlagerung beider Ebenen werden sowohl die Höhenunterschiede als auch die Geländeformen deutlich sichtbar. Besonders die Kraterstruktur und die umliegenden Gebirgsausläufer lassen sich dadurch gut erkennen.
 
-**Übung** **Geländedarstellung**
+**Übung 2** **Geländedarstellung**
 
 Relief Japan
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/japan.jpg?raw=true)
 
-**#Übung**
+2. Reliefkarte Japan
+Bei dieser Karte wurde eine Reliefkarte von Japan erstellt mithilfe eines weltweiten Hillshades. Daraufhin wurden Neigung, Hillshade und Schummerung erstellt. Das diente vorallem dem Zweck der optischen Darstellung, mithilfe vom Imhofstyles wurden die Layer mit einer vorbereiteten Farbeinstellung versehen. Diese Layer wurden dann übereinander gelegt und ergaben somit das fertige Bild. Außerdem wurde eine weltweite Maske zugeschnitten auf Japan, damit dieses Land heraussticht und der umliegende Rest etwas verblasst dargestellt wird. Durch die Kombination dieser Darstellungsformen entsteht ein räumlicher Gesamteindruck der japanischen Inselwelt.
+
+**#Übung 3**
 
 
 Relief Brandenburg [**#Übung **

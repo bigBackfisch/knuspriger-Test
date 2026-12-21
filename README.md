@@ -9,7 +9,7 @@
 1. Digitales Höhenmodell des Nevado de Toluca
 Für die Darstellung des Vulkans Nevado de Toluca wurde ein digitales Höhenmodell (DEM) als Datengrundlage verwendet. Aus diesem wurde zunächst ein Hillshade berechnet, um die topographischen Strukturen hervorzuheben. Anschließend wurde das Höhenmodell mit einer abgestuften Farbgebung versehen und mit dem Hillshade übereinander gelegt. Durch die Überlagerung beider Ebenen werden sowohl die Höhenunterschiede als auch die Geländeformen deutlich sichtbar. Besonders die Kraterstruktur und die umliegenden Gebirgsausläufer lassen sich dadurch gut erkennen.
 
-**Übung 2** 
+**#Übung 2** 
 
 **##Relief Japan**
 
@@ -33,12 +33,16 @@ Bei dieser Übung wurde wieder ein Relief erstellt, diesmal von Brandenburg. Mit
 **#Übung**
 **##Beispiel**
 
-Berlin Kinderarmut [**#Übung **
-**##Beispiel**
+
+
+**#Übung 4**
+**##Berlin Kinderarmut**
 
 
 
 ![enter image description here](https://github.com/bigBackfisch/knuspriger-Test/blob/main/Karte.png?raw=true)
+
+Bei dieser Übung wurde die Höhendarstellung etwas missbräuchlich genutzt. Die Ausgangsdaten waren eine Tabelle mit verschiedenen statistischen Daten zu Kinderarmut und ein Layer zu den Bezirken Berlins. Nun wurden die statistischen Daten genutzt als Höhenangabe in einer 3D szene um die Bezirke je nach Kinderarmut unterschiedlich hoch darzustellen. Dazu kam noch eine Farbdarstellung die sich auf andere Daten der Tabelle gestützt hat, somit wurde deutlich wo in Berlin die größte Kinderarmut herrscht.
 
 **#Übung**
 
